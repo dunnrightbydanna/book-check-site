@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murder at the Harvest Festival — Make Your Accusation</title>
+<style>
+body{background:#f3ecdc;font-family:Georgia,'Times New Roman',serif;
+color:#262019;margin:0;padding:2rem 1rem 3rem;font-size:1.25rem;line-height:1.6;}
+.file{max-width:640px;margin:0 auto;background:#fffdf4;border:3px solid #4a4234;
+border-radius:10px;padding:2rem 1.6rem 2.2rem;box-shadow:0 6px 24px rgba(60,50,30,.22);}
+.stamp{display:inline-block;border:3px solid #8a3324;color:#8a3324;
+font-family:'Courier New',monospace;font-weight:bold;letter-spacing:.12em;
+font-size:1.05rem;padding:.3rem .8rem;transform:rotate(-4deg);margin-bottom:1.2rem;}
+h1{font-size:1.9rem;line-height:1.3;margin:.2rem 0 .3rem;}
+h2{font-size:1.2rem;font-weight:normal;font-style:italic;color:#4a4234;
+margin:0 0 1.3rem;}
+p{line-height:1.6;margin:0 0 1.2rem;}
+label{display:block;font-weight:bold;font-size:1.2rem;margin-bottom:.5rem;}
+input{width:100%;box-sizing:border-box;font-size:1.3rem;padding:1rem;
+border:3px solid #4a4234;border-radius:8px;background:#ffffff;font-family:inherit;
+color:#262019;}
+input:focus{outline:4px solid #8a3324;outline-offset:2px;}
+button{display:block;width:100%;margin-top:1rem;font-size:1.35rem;font-weight:bold;
+padding:1.1rem 1rem;cursor:pointer;min-height:64px;
+background:#8a3324;color:#fffdf4;border:none;border-radius:8px;letter-spacing:.03em;
+font-family:inherit;}
+button:focus{outline:4px solid #4a4234;outline-offset:2px;}
+#result{display:none;margin-top:1.4rem;padding:1.1rem 1.2rem;line-height:1.6;
+border-radius:8px;font-size:1.2rem;}
+#result.right{display:block;background:#e4eed6;border:3px solid #3f6128;color:#22331a;}
+#result.wrong{display:block;background:#f7e3da;border:3px solid #8a4432;color:#4a2318;}
+.small{font-size:1.05rem;color:#4a4234;margin-top:1.8rem;line-height:1.6;}
+a{color:#8a3324;font-weight:bold;}
+.nav{margin-top:1.6rem;font-size:1.1rem;line-height:1.7;}
+</style>
+</head>
+<body>
+<div class="file">
+  <div class="stamp">FINAL ACCUSATION</div>
+  <h1>Murder at the Harvest Festival — Make Your Accusation</h1>
+  <h2>Word Search Case Files &middot; Case No. 1</h2>
+  <p><b>Stop.</b> This page is for the very end of the book, after Clue No. 12. If you have crossed off every innocent and one name is left standing on your case board, type that name here.</p>
+  <label for="answer">Type the name exactly as it appears in your book</label>
+  <input id="answer" type="text" autocomplete="off"
+         placeholder="Type the name here">
+  <button id="go">Make the accusation</button>
+  <div id="result" aria-live="polite"></div>
+  <p class="small">The check runs entirely on this page: your answer is compared against a one-way fingerprint and is never sent anywhere.</p>
+  <p class="nav"><a href="../index.html">&larr; Back to all book checks</a></p>
+</div>
+<script>
+var RIGHT_MSG = "<b>CASE CLOSED.</b> You named the killer. Every circled word, every leftover letter, every crossed-off name led here. Thank you for working the Harvest Festival case \u2014 Case No. 2 is coming.";
+var WRONG_MSG = "<b>That&rsquo;s not the killer.</b> That name was cleared by the clues \u2014 or one clue was read wrong along the way. Go back to your case board, check your crossings-off, and try again.";
+/*SHA256-BEGIN*/
+function sha256(ascii){function rr(v,a){return(v>>>a)|(v<<(32-a));}
+var maxWord=Math.pow(2,32),result='';var words=[],asciiBitLength=ascii.length*8;
+var hash=sha256.h=sha256.h||[],k=sha256.k=sha256.k||[];var primeCounter=k.length;
+var isComposite={};for(var candidate=2;primeCounter<64;candidate++){
+if(!isComposite[candidate]){for(var i=0;i<313;i+=candidate){isComposite[i]=candidate;}
+hash[primeCounter]=(Math.pow(candidate,.5)*maxWord)|0;
+k[primeCounter++]=(Math.pow(candidate,1/3)*maxWord)|0;}}
+ascii+='\x80';while(ascii.length%64-56)ascii+='\x00';
+for(var i=0;i<ascii.length;i++){var j=ascii.charCodeAt(i);if(j>>8)return null;
+words[i>>2]|=j<<((3-i)%4)*8;}
+words[words.length]=(asciiBitLength/maxWord)|0;words[words.length]=asciiBitLength;
+for(var j=0;j<words.length;){var w=words.slice(j,j+=16),oldHash=hash;
+hash=hash.slice(0,8);for(var i=0;i<64;i++){var w15=w[i-15],w2=w[i-2];
+var a=hash[0],e=hash[4];
+var temp1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]
++(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]
++(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+var temp2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+hash=[(temp1+temp2)|0].concat(hash);hash[4]=(hash[4]+temp1)|0;}
+for(var i=0;i<8;i++){hash[i]=(hash[i]+oldHash[i])|0;}}
+for(var i=0;i<8;i++){for(var j=3;j+1;j--){var b=(hash[i]>>(j*8))&255;
+result+=((b<16)?0:'')+b.toString(16);}}return result;}
+/*SHA256-END*/
+function normName(s){return s.toLowerCase().replace(/-/g,' ')
+.replace(/[^a-z ]/g,'').replace(/\s+/g,' ').replace(/^\s+|\s+$/g,'');}
+
+var EXPECTED = 'f05c6dea6156796edc759e73adfc52813dd1df1197b5ed333876d4052bb9ad7e';
+function checkAnswer(){
+  var v = normName(document.getElementById('answer').value);
+  var out = document.getElementById('result');
+  if(!v){ out.className='wrong'; out.style.display='block';
+    out.textContent = 'Type a name first \u2014 exactly as the case board spells it.';
+    return; }
+  if(sha256(v) === EXPECTED){ out.className='right'; out.innerHTML = RIGHT_MSG; }
+  else { out.className='wrong'; out.innerHTML = WRONG_MSG; }
+  out.style.display='block';
+}
+document.getElementById('go').addEventListener('click', checkAnswer);
+document.getElementById('answer').addEventListener('keydown', function(e){
+  if(e.key === 'Enter') checkAnswer();
+});
+</script>
+</body>
+</html>
