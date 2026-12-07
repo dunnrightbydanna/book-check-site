@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Suspect List — Name the Killer — The Suspect List</title>
+<style>
+body{background:#efe9db;font-family:Georgia,'Times New Roman',serif;
+color:#26221a;margin:0;padding:2.5rem 1rem;}
+.file{max-width:620px;margin:0 auto;background:#fbf7ec;border:3px double #4a4234;
+padding:2.2rem 2.4rem 2.4rem;box-shadow:0 6px 24px rgba(60,50,30,.25);}
+.stamp{display:inline-block;border:3px solid #6b6252;color:#6b6252;
+font-family:'Courier New',monospace;font-weight:bold;letter-spacing:.12em;
+padding:.25rem .7rem;transform:rotate(-4deg);margin-bottom:1.1rem;}
+h1{font-size:1.55rem;margin:.2rem 0 .4rem;letter-spacing:.02em;}
+h2{font-size:1.05rem;font-weight:normal;font-style:italic;color:#5a5142;
+margin:0 0 1.2rem;}
+p{line-height:1.55;}
+input{width:100%;box-sizing:border-box;font-size:1.1rem;padding:.65rem .8rem;
+border:2px solid #4a4234;background:#fffdf6;font-family:inherit;}
+button{margin-top:.9rem;font-size:1.05rem;padding:.6rem 1.5rem;cursor:pointer;
+background:#4a4234;color:#fbf7ec;border:none;letter-spacing:.04em;}
+#result{display:none;margin-top:1.3rem;padding:1rem 1.2rem;line-height:1.5;}
+#result.right{display:block;background:#e6efdc;border:2px solid #4c6b3c;}
+#result.wrong{display:block;background:#f3e0d8;border:2px solid #8a4432;}
+.small{font-size:.85rem;color:#6b6252;margin-top:1.6rem;line-height:1.5;}
+a{color:#4a4234;}
+</style>
+</head>
+<body>
+<div class="file">
+  <div class="stamp">FINAL ACCUSATION</div>
+  <h1>The Suspect List — Name the Killer</h1>
+  <h2>Book Three: The Red-Eye to Transylvania — end-of-book check</h2>
+  <p><b>Stop.</b> This page is for the very end of the book, after the final chapter. If you have cleared every innocent and worked the crew roster down to one name, type that name here to make your accusation.</p>
+  <input id="answer" type="text" autocomplete="off"
+         placeholder="Type the name here">
+  <br>
+  <button id="go">Make the accusation</button>
+  <div id="result"></div>
+  <p class="small">The check runs entirely on this page: your answer is compared against a one-way fingerprint and is never sent anywhere.<br>Still working the chapters? <a href="index.html">&larr; Back to the chapter checks</a></p>
+</div>
+<script>
+var RIGHT_MSG = "<b>CASE CLOSED.</b> You named the killer. Every cleared name, every clue, every highlight led here. Thank you for flying the red-eye \u2014 the next case in The Suspect List is coming.";
+var WRONG_MSG = "<b>WRONG.</b> That is not the killer. Somewhere aboard this airplane an innocent was cleared too early, or a clue was read wrong. The killer thanks you for your discretion.";
+
+/*SHA256-BEGIN*/
+function sha256(ascii){function rr(v,a){return(v>>>a)|(v<<(32-a));}
+var maxWord=Math.pow(2,32),result='';var words=[],asciiBitLength=ascii.length*8;
+var hash=sha256.h=sha256.h||[],k=sha256.k=sha256.k||[];var primeCounter=k.length;
+var isComposite={};for(var candidate=2;primeCounter<64;candidate++){
+if(!isComposite[candidate]){for(var i=0;i<313;i+=candidate){isComposite[i]=candidate;}
+hash[primeCounter]=(Math.pow(candidate,.5)*maxWord)|0;
+k[primeCounter++]=(Math.pow(candidate,1/3)*maxWord)|0;}}
+ascii+='\x80';while(ascii.length%64-56)ascii+='\x00';
+for(var i=0;i<ascii.length;i++){var j=ascii.charCodeAt(i);if(j>>8)return null;
+words[i>>2]|=j<<((3-i)%4)*8;}
+words[words.length]=(asciiBitLength/maxWord)|0;words[words.length]=asciiBitLength;
+for(var j=0;j<words.length;){var w=words.slice(j,j+=16),oldHash=hash;
+hash=hash.slice(0,8);for(var i=0;i<64;i++){var w15=w[i-15],w2=w[i-2];
+var a=hash[0],e=hash[4];
+var temp1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]
++(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]
++(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+var temp2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+hash=[(temp1+temp2)|0].concat(hash);hash[4]=(hash[4]+temp1)|0;}
+for(var i=0;i<8;i++){hash[i]=(hash[i]+oldHash[i])|0;}}
+for(var i=0;i<8;i++){for(var j=3;j+1;j--){var b=(hash[i]>>(j*8))&255;
+result+=((b<16)?0:'')+b.toString(16);}}return result;}
+/*SHA256-END*/
+function normName(s){return s.toLowerCase().replace(/-/g,' ')
+.replace(/[^a-z ]/g,'').replace(/\s+/g,' ').replace(/^\s+|\s+$/g,'');}
+
+
+var EXPECTED = 'd99edf15671585e14f9966c15331bc55a61660dd3ba48b1f8b01b925f36c0dbc';
+function checkAnswer(){
+  var v = normName(document.getElementById('answer').value);
+  var out = document.getElementById('result');
+  if(!v){ out.className='wrong'; out.style.display='block';
+    out.textContent = 'Type a name first — exactly as the registry spells it.';
+    return; }
+  if(sha256(v) === EXPECTED){ out.className='right'; out.innerHTML = RIGHT_MSG; }
+  else { out.className='wrong'; out.innerHTML = WRONG_MSG; }
+  out.style.display='block';
+}
+document.getElementById('go').addEventListener('click', checkAnswer);
+document.getElementById('answer').addEventListener('keydown', function(e){
+  if(e.key === 'Enter') checkAnswer();
+});
+
+</script>
+</body>
+</html>

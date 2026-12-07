@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Suspect List — Check a Name</title>
+<style>
+body{background:#f3ecdc;font-family:Georgia,'Times New Roman',serif;
+color:#262019;margin:0;padding:2rem 1rem 3rem;font-size:1.25rem;line-height:1.6;}
+.file{max-width:640px;margin:0 auto;background:#fffdf4;border:3px solid #4a4234;
+border-radius:10px;padding:2rem 1.6rem 2.2rem;box-shadow:0 6px 24px rgba(60,50,30,.22);}
+.stamp{display:inline-block;border:3px solid #8a3324;color:#8a3324;
+font-family:'Courier New',monospace;font-weight:bold;letter-spacing:.12em;
+font-size:1.05rem;padding:.3rem .8rem;transform:rotate(-4deg);margin-bottom:1.2rem;}
+h1{font-size:1.9rem;line-height:1.3;margin:.2rem 0 .3rem;}
+h2{font-size:1.2rem;font-weight:normal;font-style:italic;color:#4a4234;
+margin:0 0 1.3rem;}
+p{line-height:1.6;margin:0 0 1.2rem;}
+label{display:block;font-weight:bold;font-size:1.2rem;margin-bottom:.5rem;}
+input{width:100%;box-sizing:border-box;font-size:1.3rem;padding:1rem;
+border:3px solid #4a4234;border-radius:8px;background:#ffffff;font-family:inherit;
+color:#262019;}
+input:focus{outline:4px solid #8a3324;outline-offset:2px;}
+button{display:block;width:100%;margin-top:1rem;font-size:1.35rem;font-weight:bold;
+padding:1.1rem 1rem;cursor:pointer;min-height:64px;
+background:#4a4234;color:#fffdf4;border:none;border-radius:8px;letter-spacing:.03em;
+font-family:inherit;}
+button:focus{outline:4px solid #8a3324;outline-offset:2px;}
+.chs{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.4rem;}
+.chs button{flex:1 1 30%;width:auto;margin-top:0;font-size:1.15rem;
+padding:.85rem .4rem;min-height:60px;background:#fffdf4;color:#4a4234;
+border:3px solid #4a4234;}
+.chs button.on{background:#4a4234;color:#fffdf4;}
+#result{display:none;margin-top:1.4rem;padding:1.1rem 1.2rem;line-height:1.6;
+border-radius:8px;font-size:1.2rem;}
+#result.right{display:block;background:#e4eed6;border:3px solid #3f6128;color:#22331a;}
+#result.wrong{display:block;background:#f7e3da;border:3px solid #8a4432;color:#4a2318;}
+.small{font-size:1.05rem;color:#4a4234;margin-top:1.8rem;line-height:1.6;}
+a{color:#8a3324;font-weight:bold;}
+.nav{margin-top:1.6rem;font-size:1.1rem;line-height:1.7;}
+</style>
+</head>
+<body>
+<div class="file">
+  <div class="stamp">CASE FILE #003</div>
+  <h1>The Suspect List — Check a Name</h1>
+  <h2>Book Three: The Red-Eye to Transylvania</h2>
+  <p id="blurb"></p>
+  <label>Which chapter did you finish?</label>
+  <div class="chs">
+    <button type="button" id="chb1" onclick="pick(1)">Chapter 1</button>
+    <button type="button" id="chb2" onclick="pick(2)">Chapter 2</button>
+    <button type="button" id="chb3" onclick="pick(3)">Chapter 3</button>
+    <button type="button" id="chb4" onclick="pick(4)">Chapter 4</button>
+    <button type="button" id="chb5" onclick="pick(5)">Chapter 5</button>
+    <button type="button" id="chb6" onclick="pick(6)">Chapter 6</button>
+    <button type="button" id="chb7" onclick="pick(7)">Chapter 7</button>
+    <button type="button" id="chb8" onclick="pick(8)">Chapter 8</button>
+    <button type="button" id="chb9" onclick="pick(9)">Chapter 9</button>
+    <button type="button" id="chb10" onclick="pick(10)">Chapter 10</button>
+  </div>
+  <label for="answer">Type the name exactly as it appears in your book</label>
+  <input id="answer" type="text" autocomplete="off"
+         placeholder="Type the name here">
+  <button id="go">Check the name</button>
+  <div id="result" aria-live="polite"></div>
+  <p class="small">The check runs entirely on this page: your answer is compared against a one-way fingerprint and is never sent anywhere.</p>
+  <p class="nav">Finished the whole book? <a href="finale.html">Name the killer &rarr;</a><br>
+  <a href="../index.html">&larr; Back to all book checks</a></p>
+</div>
+<script>
+
+/*SHA256-BEGIN*/
+function sha256(ascii){function rr(v,a){return(v>>>a)|(v<<(32-a));}
+var maxWord=Math.pow(2,32),result='';var words=[],asciiBitLength=ascii.length*8;
+var hash=sha256.h=sha256.h||[],k=sha256.k=sha256.k||[];var primeCounter=k.length;
+var isComposite={};for(var candidate=2;primeCounter<64;candidate++){
+if(!isComposite[candidate]){for(var i=0;i<313;i+=candidate){isComposite[i]=candidate;}
+hash[primeCounter]=(Math.pow(candidate,.5)*maxWord)|0;
+k[primeCounter++]=(Math.pow(candidate,1/3)*maxWord)|0;}}
+ascii+='\x80';while(ascii.length%64-56)ascii+='\x00';
+for(var i=0;i<ascii.length;i++){var j=ascii.charCodeAt(i);if(j>>8)return null;
+words[i>>2]|=j<<((3-i)%4)*8;}
+words[words.length]=(asciiBitLength/maxWord)|0;words[words.length]=asciiBitLength;
+for(var j=0;j<words.length;){var w=words.slice(j,j+=16),oldHash=hash;
+hash=hash.slice(0,8);for(var i=0;i<64;i++){var w15=w[i-15],w2=w[i-2];
+var a=hash[0],e=hash[4];
+var temp1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]
++(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]
++(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+var temp2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+hash=[(temp1+temp2)|0].concat(hash);hash[4]=(hash[4]+temp1)|0;}
+for(var i=0;i<8;i++){hash[i]=(hash[i]+oldHash[i])|0;}}
+for(var i=0;i<8;i++){for(var j=3;j+1;j--){var b=(hash[i]>>(j*8))&255;
+result+=((b<16)?0:'')+b.toString(16);}}return result;}
+/*SHA256-END*/
+function normName(s){return s.toLowerCase().replace(/-/g,' ')
+.replace(/[^a-z ]/g,'').replace(/\s+/g,' ').replace(/^\s+|\s+$/g,'');}
+
+var CHAPTERS = {
+1: {title: "The Note in the Seat Pocket", hash: 'a438f490d87217f2cb288d9f75de1c3ab9509628c69dbfd28c7fdca52fcfa151', right: "<b>Cleared!</b> That is the name Chapter One leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. One name down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+2: {title: "The Second Meal Tray", hash: 'a8e06a53a51d1e91b8ea55f0e9f162683b3d8720b39bc990c033c4d7147b0e3f', right: "<b>Cleared!</b> That is the name Chapter Two leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Two names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+3: {title: "The Borrowed Headphones", hash: 'e094636e2f779061d1a7812ab0f38cecd788b32c63213afd44cb11492c081dc6', right: "<b>Cleared!</b> That is the name Chapter Three leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Three names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+4: {title: "The Lavatory Queue", hash: '8c57a968ca337c5c671da4f611dca9e7e2a49a208ebf52d97d24759f17622dcd', right: "<b>Cleared!</b> That is the name Chapter Four leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Four names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+5: {title: "The Torn Boarding Pass", hash: '3d304edd8aeb9e163b4b47e6ca57b6efb66d9efc745ad9d3ce0b12a45852c702', right: "<b>Cleared!</b> That is the name Chapter Five leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Five names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+6: {title: "The Moved Carry-On", hash: '8ea9b7eecf5068acf1722478103ae3d1312f5587c92b079a21168e44e154403c', right: "<b>Cleared!</b> That is the name Chapter Six leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Six names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+7: {title: "The Whisper at Row 30", hash: '0a1acf51cff0ba5a1ba6ad4793a473a79214f218ffd9d30ea770f21e483d9814', right: "<b>Cleared!</b> That is the name Chapter Seven leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Seven names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+8: {title: "The Empty Seat", hash: 'b0fb8fe402c0413eaa42cee56581306af16d1f4b85076f6b72bd2b2c64bb3c57', right: "<b>Cleared!</b> That is the name Chapter Eight leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Eight names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+9: {title: "The Last to Board", hash: '8c663bc87cc43aa126f5e525d6eba28a6d59c76eff8070e5add615529639c1fe', right: "<b>Cleared!</b> That is the name Chapter Nine leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Nine names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."},
+10: {title: "The Case at the Forward Galley", hash: '41c33c22a1d9b94795e926e18d13b484075a9cd1500e43253865f887393e8e53', right: "<b>Cleared!</b> That is the name Chapter Ten leaves standing &mdash; and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. Ten names down.", wrong: "<b>That&rsquo;s not the name.</b> Check your highlighting and go over the clues once more, one at a time, and try again."}
+};
+var WORDS = {1:'One',2:'Two',3:'Three',4:'Four',5:'Five',6:'Six',7:'Seven',
+8:'Eight',9:'Nine',10:'Ten'};
+var cur = 1;
+function pick(n){
+  cur = n;
+  for (var i = 1; i <= 10; i++){
+    document.getElementById('chb' + i).className = (i === n) ? 'on' : '';
+  }
+  document.getElementById('blurb').innerHTML =
+    'Finished <b>Chapter ' + WORDS[n] + ' &mdash; ' + CHAPTERS[n].title +
+    '</b>? Type the one name the clues left standing in the Master ' +
+    'Passenger Registry, exactly as it appears in your book. This page ' +
+    'will tell you right away whether that passenger is cleared.';
+  var out = document.getElementById('result');
+  out.style.display = 'none'; out.className = '';
+}
+function checkAnswer(){
+  var v = normName(document.getElementById('answer').value);
+  var out = document.getElementById('result');
+  if(!v){ out.className='wrong'; out.style.display='block';
+    out.textContent = 'Type a name first \u2014 exactly as it appears in your book.';
+    return; }
+  if(sha256(v) === CHAPTERS[cur].hash){
+    out.className='right'; out.innerHTML = CHAPTERS[cur].right;
+  } else { out.className='wrong'; out.innerHTML = CHAPTERS[cur].wrong; }
+  out.style.display='block';
+}
+document.getElementById('go').addEventListener('click', checkAnswer);
+document.getElementById('answer').addEventListener('keydown', function(e){
+  if(e.key === 'Enter') checkAnswer();
+});
+pick(1);
+</script>
+</body>
+</html>
