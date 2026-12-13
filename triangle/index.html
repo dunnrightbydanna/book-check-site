@@ -38,6 +38,22 @@ border-radius:8px;font-size:1.2rem;}
 .small{font-size:1.05rem;color:#4a4234;margin-top:1.8rem;line-height:1.6;}
 a{color:#8a3324;font-weight:bold;}
 .nav{margin-top:1.6rem;font-size:1.1rem;line-height:1.7;}
+
+.buy{margin-top:1.8rem;border:3px solid #8a3324;border-radius:10px;
+background:#f3ecdc;padding:1.1rem 1.2rem 1.2rem;text-align:center;}
+.buy .buy-head{font-family:'Courier New',monospace;font-weight:bold;
+letter-spacing:.1em;text-transform:uppercase;color:#8a3324;font-size:1rem;
+margin-bottom:.5rem;}
+.buy p{margin:0 0 .8rem;line-height:1.55;}
+.buy p:last-child{margin-bottom:0;}
+a.buybtn{display:inline-block;background:#8a3324;color:#fffdf4;font-weight:bold;
+text-decoration:none;padding:.75rem 1.2rem;border-radius:8px;margin:.2rem;}
+a.buybtn:focus,a.buybtn:hover{outline:4px solid #4a4234;outline-offset:2px;}
+.buy .soon{font-weight:bold;}
+.buy.big{padding:1.5rem 1.3rem 1.6rem;}
+.buy.big .buy-head{font-size:1.15rem;}
+.buy.big a.buybtn{display:block;font-size:1.25rem;padding:1rem 1.2rem;}
+.xbooks{margin-top:1.4rem;font-size:1.05rem;line-height:1.7;text-align:center;}
 </style>
 </head>
 <body>
@@ -65,6 +81,11 @@ a{color:#8a3324;font-weight:bold;}
   <button id="go">Check the name</button>
   <div id="result" aria-live="polite"></div>
   <p class="small">The check runs entirely on this page: your answer is compared against a one-way fingerprint and is never sent anywhere.</p>
+  <div class="buy">
+    <div class="buy-head">More Cases In The Suspect List</div><p><span class="soon">Book Three: The Red-Eye to Transylvania</span> &mdash; coming very soon.</p><p>New to the series? Start where it all began, aboard the Salem Flyer.</p><p><a class="buybtn" href="https://www.amazon.com/dp/B0HV5FFNMQ">Get Book One: The Train Ride to Salem &mdash; on Amazon</a></p>
+  </div>
+  <p class="xbooks">Check another book: <a href="../check/">Book 1</a> &middot; <b>Book 2</b> &middot; <a href="../redeye/">Book 3</a> &middot; <a href="../poveglia/">Book 4</a><br>
+  <a href="../index.html">&larr; The Suspect List &mdash; all the case files</a></p>
   <p class="nav">Finished the whole book? <a href="finale.html">Name the killer &rarr;</a><br>
   <a href="../index.html">&larr; Back to all book checks</a></p>
 </div>
