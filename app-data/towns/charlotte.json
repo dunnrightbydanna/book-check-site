@@ -1,0 +1,992 @@
+{
+  "id": "charlotte",
+  "name": "Charlotte",
+  "state": "NC",
+  "live": true,
+  "webWheel": "https://dunnrightbydanna.com/w/charlotte",
+  "cuisines": [
+    {
+      "name": "American",
+      "color": "#0057FF",
+      "tag": "Soul food, taverns & all-day kitchens"
+    },
+    {
+      "name": "Mexican",
+      "color": "#E8002D",
+      "tag": "Tacos, birria & tequila"
+    },
+    {
+      "name": "Italian",
+      "color": "#00A651",
+      "tag": "Pasta, red sauce & family-style feasts"
+    },
+    {
+      "name": "Seafood",
+      "color": "#0277BD",
+      "tag": "Raw bars, oysters & fresh catch"
+    },
+    {
+      "name": "Asian & Sushi",
+      "color": "#009688",
+      "tag": "Sushi, Thai, dumplings & Vietnamese"
+    },
+    {
+      "name": "Pizza",
+      "color": "#FFC400",
+      "tag": "NY slices, Neapolitan & brewery pies"
+    },
+    {
+      "name": "Burgers",
+      "color": "#FF6A00",
+      "tag": "Smash burgers, Wagyu & burger joints"
+    },
+    {
+      "name": "Breakfast & Brunch",
+      "color": "#FFB300",
+      "tag": "Diners, bakeries & Southern brunch"
+    },
+    {
+      "name": "Mediterranean",
+      "color": "#7CB342",
+      "tag": "Greek, tapas & Middle Eastern plates"
+    },
+    {
+      "name": "Indian",
+      "color": "#FF5722",
+      "tag": "Modern Indian & street food"
+    },
+    {
+      "name": "BBQ",
+      "color": "#B45309",
+      "tag": "NC smokehouses & Southern barbecue"
+    },
+    {
+      "name": "Steakhouse",
+      "color": "#4E342E",
+      "tag": "Old-school steaks & speakeasy cellars"
+    },
+    {
+      "name": "Fine Dining",
+      "color": "#546E7A",
+      "tag": "Tasting menus & white-tablecloth Charlotte"
+    }
+  ],
+  "restaurants": {
+    "American": [
+      {
+        "name": "Mert's Heart and Soul",
+        "desc": "Charlotte's soul-food institution — Lowcountry plates at the Fourth Ward edge, a fixture for two decades.",
+        "price": "$$",
+        "vibe": "Soul food legend",
+        "sponsored": false,
+        "phone": "(704) 342-4222",
+        "area": "Uptown",
+        "address": "214 N College St"
+      },
+      {
+        "name": "The Asbury",
+        "desc": "Modern Southern cooking inside the historic Dunhill Hotel.",
+        "price": "$$",
+        "vibe": "Modern Southern",
+        "sponsored": false,
+        "phone": "(704) 342-1193",
+        "area": "Uptown",
+        "address": "235 N Tryon St"
+      },
+      {
+        "name": "Alexander Michael's",
+        "desc": "Fourth Ward tavern — pub plates, no reservations, all neighborhood.",
+        "price": "$$",
+        "vibe": "Tavern / pub",
+        "sponsored": false,
+        "phone": "(704) 332-6789",
+        "area": "Uptown",
+        "address": "401 W 9th St"
+      },
+      {
+        "name": "Jimmy Pearls",
+        "desc": "Afro-Southern and Chesapeake soul food at The Market at 7th Street.",
+        "price": "$$",
+        "vibe": "Market at 7th St",
+        "sponsored": false,
+        "phone": "(980) 263-9677",
+        "area": "Uptown",
+        "address": "224 E 7th St"
+      },
+      {
+        "name": "204 North Kitchen & Cocktails",
+        "desc": "New American Carolina cooking in the theatre district on Tryon.",
+        "price": "$$",
+        "vibe": "Theatre district",
+        "sponsored": false,
+        "phone": "(704) 333-3747",
+        "area": "Uptown",
+        "address": "204 N Tryon St"
+      },
+      {
+        "name": "Valhalla Pub & Eatery",
+        "desc": "Viking-themed gastropub on Church Street — hearty plates, big energy.",
+        "price": "$$",
+        "vibe": "Viking gastropub",
+        "sponsored": false,
+        "phone": "(704) 332-3273",
+        "area": "Uptown",
+        "address": "317 S Church St"
+      },
+      {
+        "name": "The Suffolk Punch",
+        "desc": "Brewpub, coffee bar and kitchen all in one on Griffith Street.",
+        "price": "$$",
+        "vibe": "Brewpub + coffee",
+        "sponsored": false,
+        "phone": "(704) 319-8650",
+        "area": "South End",
+        "address": "2911 Griffith St"
+      },
+      {
+        "name": "The Olde Mecklenburg Brewery",
+        "desc": "Charlotte's original craft brewery — German beer hall and biergarten in LoSo.",
+        "price": "$$",
+        "vibe": "Beer hall",
+        "sponsored": false,
+        "phone": "(704) 525-5644",
+        "area": "LoSo",
+        "address": "4150 Yancey Rd"
+      },
+      {
+        "name": "300 East",
+        "desc": "Eclectic Dilworth bistro doing it since 1986 on East Blvd.",
+        "price": "$$",
+        "vibe": "Since 1986",
+        "sponsored": false,
+        "phone": "(704) 332-6507",
+        "area": "Dilworth",
+        "address": "300 East Blvd"
+      },
+      {
+        "name": "Fenwick's on Providence",
+        "desc": "Comfort bistro since 1984 — reopened in 2025 under new ownership.",
+        "price": "$$",
+        "vibe": "Comeback story",
+        "sponsored": true,
+        "phone": "(704) 333-2750",
+        "area": "Myers Park",
+        "address": "511 Providence Rd"
+      },
+      {
+        "name": "Napa on Providence",
+        "desc": "California-style kitchen and wine bar off Providence Road.",
+        "price": "$$",
+        "vibe": "Napa-style",
+        "sponsored": false,
+        "phone": "(704) 900-8535",
+        "area": "Myers Park",
+        "address": "110 Perrin Pl"
+      },
+      {
+        "name": "Haberdish",
+        "desc": "Southern kitchen and famous fried chicken on Davidson Street.",
+        "price": "$$$",
+        "vibe": "Fried chicken",
+        "sponsored": false,
+        "phone": "(704) 817-1084",
+        "area": "NoDa",
+        "address": "3106 N Davidson St"
+      },
+      {
+        "name": "Heist Brewery",
+        "desc": "NoDa brewery and gastropub — back open after the 2024 fire.",
+        "price": "$$",
+        "vibe": "Comeback brewery",
+        "sponsored": false,
+        "phone": "(704) 375-8260",
+        "area": "NoDa",
+        "address": "2909 N Davidson St Ste 200"
+      },
+      {
+        "name": "Dish",
+        "desc": "Southern comfort plates on Thomas Ave.",
+        "price": "$$",
+        "vibe": "Comfort food",
+        "sponsored": false,
+        "phone": "(704) 344-0343",
+        "area": "Plaza Midwood",
+        "address": "1220 Thomas Ave"
+      },
+      {
+        "name": "The Workman's Friend",
+        "desc": "Irish pub fare on Central Ave.",
+        "price": "$$",
+        "vibe": "Irish pub",
+        "sponsored": false,
+        "phone": "(980) 224-8234",
+        "area": "Plaza Midwood",
+        "address": "1531 Central Ave"
+      },
+      {
+        "name": "Calle Sol Latin Café & Cevicheria",
+        "desc": "Cuban-Peruvian café and cevicheria on Thomas Ave.",
+        "price": "$$",
+        "vibe": "Latin café",
+        "sponsored": false,
+        "phone": "(704) 565-8291",
+        "area": "Plaza Midwood",
+        "address": "1205 Thomas Ave"
+      },
+      {
+        "name": "Lupie's Cafe",
+        "desc": "Southern comfort diner on Monroe Road.",
+        "price": "$",
+        "vibe": "Comfort diner",
+        "sponsored": false,
+        "phone": "(704) 374-1232",
+        "area": "East Charlotte",
+        "address": "2718 Monroe Rd"
+      },
+      {
+        "name": "Viva Chicken",
+        "desc": "Peruvian rotisserie chicken, fast-casual — born in Charlotte in 2013.",
+        "price": "$",
+        "vibe": "Rotisserie chicken",
+        "sponsored": false,
+        "phone": "(980) 335-0176",
+        "area": "Elizabeth",
+        "address": "1617 Elizabeth Ave"
+      },
+      {
+        "name": "Rooster's Wood-Fired Kitchen",
+        "desc": "Wood-fired Southern kitchen in SouthPark.",
+        "price": "$$",
+        "vibe": "Wood-fired",
+        "sponsored": false,
+        "phone": "(704) 366-8688",
+        "area": "SouthPark",
+        "address": "6601 Carnegie Blvd"
+      },
+      {
+        "name": "Harry's Grille & Tavern",
+        "desc": "Gastropub on Ayrsley Town Blvd in Steele Creek.",
+        "price": "$$",
+        "vibe": "Gastropub",
+        "sponsored": false,
+        "phone": "(704) 499-9494",
+        "area": "Steele Creek",
+        "address": "2127 Ayrsley Town Blvd #103"
+      }
+    ],
+    "Mexican": [
+      {
+        "name": "Maria's Mexican Restaurant",
+        "desc": "Birria-focused Mexican on South Blvd.",
+        "price": "$$",
+        "vibe": "Birria spot",
+        "sponsored": false,
+        "phone": "(704) 525-5075",
+        "area": "South Blvd",
+        "address": "5234 South Blvd"
+      },
+      {
+        "name": "RuRu's Tacos & Tequila",
+        "desc": "Tacos and tequila in a historic Providence Road house.",
+        "price": "$$",
+        "vibe": "Tacos & tequila",
+        "sponsored": false,
+        "phone": "(704) 332-7933",
+        "area": "Myers Park",
+        "address": "715 Providence Rd"
+      },
+      {
+        "name": "Cabo Fish Taco",
+        "desc": "Baja fish tacos on Davidson Street in NoDa.",
+        "price": "$$",
+        "vibe": "Fish tacos",
+        "sponsored": false,
+        "phone": "(704) 332-8868",
+        "area": "NoDa",
+        "address": "3201 N Davidson St"
+      },
+      {
+        "name": "Tacos El Nevado",
+        "desc": "Tacos on Central Ave in East Charlotte.",
+        "price": "$",
+        "vibe": "Tacos",
+        "sponsored": false,
+        "phone": "(704) 563-4667",
+        "area": "East Charlotte",
+        "address": "4715 Central Ave"
+      },
+      {
+        "name": "Three Amigos Mexican Grill & Cantina",
+        "desc": "Mexican grill and cantina on Central Ave.",
+        "price": "$$",
+        "vibe": "Cantina",
+        "sponsored": false,
+        "phone": "(704) 536-1851",
+        "area": "East Charlotte",
+        "address": "2917 Central Ave Ste A"
+      },
+      {
+        "name": "Paco's Tacos & Tequila",
+        "desc": "Tex-Mex and tequila in SouthPark.",
+        "price": "$$",
+        "vibe": "Tex-Mex",
+        "sponsored": false,
+        "phone": "(704) 716-8226",
+        "area": "SouthPark",
+        "address": "6401 Morrison Blvd #8A"
+      },
+      {
+        "name": "Mal Pan",
+        "desc": "Modern taqueria and cocktail bar on Piedmont Row.",
+        "price": "$$",
+        "vibe": "Modern taqueria",
+        "sponsored": false,
+        "phone": "(980) 298-6138",
+        "area": "SouthPark",
+        "address": "4625 Piedmont Row Dr #115-D"
+      }
+    ],
+    "Italian": [
+      {
+        "name": "Aria Tuscan Grill",
+        "desc": "Tuscan grill on Tryon Street — an Uptown Italian classic.",
+        "price": "$$$",
+        "vibe": "Tuscan grill",
+        "sponsored": false,
+        "phone": "(704) 376-8880",
+        "area": "Uptown",
+        "address": "100 N Tryon St"
+      },
+      {
+        "name": "Luce Ristorante & Bar",
+        "desc": "Italian dining inside the Truist Center on Tryon Street.",
+        "price": "$$",
+        "vibe": "Truist Center",
+        "sponsored": false,
+        "phone": "(704) 344-9222",
+        "area": "Uptown",
+        "address": "214 N Tryon St Ste J"
+      },
+      {
+        "name": "Angeline's",
+        "desc": "Italian-inspired modern American inside the Kimpton Tryon Park Hotel.",
+        "price": "$$$",
+        "vibe": "Hotel dining",
+        "sponsored": false,
+        "phone": "(704) 445-2540",
+        "area": "Uptown",
+        "address": "303 S Church St"
+      },
+      {
+        "name": "Stagioni",
+        "desc": "Seasonal Italian in the Providence Road house it shares with RuRu's.",
+        "price": "$$$",
+        "vibe": "Seasonal Italian",
+        "sponsored": false,
+        "phone": "(704) 372-8110",
+        "area": "Myers Park",
+        "address": "715 Providence Rd"
+      },
+      {
+        "name": "Ever Andalo",
+        "desc": "Handmade pasta in NoDa, from the Haberdish family.",
+        "price": "$$$",
+        "vibe": "Handmade pasta",
+        "sponsored": false,
+        "phone": "(704) 910-6543",
+        "area": "NoDa",
+        "address": "3116 N Davidson St"
+      },
+      {
+        "name": "Mama Ricotta's",
+        "desc": "Family-style Italian since the early '90s — the penne alla vodka people drive across town for.",
+        "price": "$$",
+        "vibe": "Family-style",
+        "sponsored": false,
+        "phone": "(704) 343-0148",
+        "area": "Midtown",
+        "address": "601 S Kings Dr Ste AA"
+      },
+      {
+        "name": "Zinicola",
+        "desc": "Family-owned Italian in Ballantyne Village.",
+        "price": "$$",
+        "vibe": "Family-owned",
+        "sponsored": false,
+        "phone": "(980) 299-2979",
+        "area": "Ballantyne",
+        "address": "14835 Ballantyne Village Way"
+      }
+    ],
+    "Seafood": [
+      {
+        "name": "Sea Level NC",
+        "desc": "NC-oyster raw bar from the Eat 704 crew — Uptown's Carolina seafood anchor.",
+        "price": "$$$",
+        "vibe": "Carolina raw bar",
+        "sponsored": false,
+        "phone": "(704) 412-2616",
+        "area": "Uptown",
+        "address": "129 E 5th St"
+      },
+      {
+        "name": "Fin & Fino",
+        "desc": "Social plates and raw-bar favorites on Levine Avenue of the Arts.",
+        "price": "$$$",
+        "vibe": "Social plates",
+        "sponsored": false,
+        "phone": "(704) 800-5680",
+        "area": "Uptown",
+        "address": "135 Levine Avenue of the Arts"
+      },
+      {
+        "name": "The Waterman Fish Bar",
+        "desc": "Raw bar and fish-house favorites in South End, from the Eat 704 group.",
+        "price": "$$",
+        "vibe": "Fish bar",
+        "sponsored": false,
+        "phone": "(704) 275-5558",
+        "area": "South End",
+        "address": "2729 South Blvd Ste D"
+      },
+      {
+        "name": "Cajun Queen",
+        "desc": "Cajun and Creole seafood with live jazz on 7th Street.",
+        "price": "$$",
+        "vibe": "Live jazz",
+        "sponsored": false,
+        "phone": "(704) 377-9017",
+        "area": "Elizabeth",
+        "address": "1800 E 7th St"
+      },
+      {
+        "name": "Boardwalk Billy's Raw Bar & Ribs",
+        "desc": "Raw bar plus BBQ ribs out by UNC Charlotte.",
+        "price": "$$",
+        "vibe": "Raw bar + ribs",
+        "sponsored": false,
+        "phone": "(704) 503-7427",
+        "area": "University",
+        "address": "9005 J M Keynes Dr #2"
+      }
+    ],
+    "Asian & Sushi": [
+      {
+        "name": "Basil Thai Cuisine",
+        "desc": "Upscale Thai on Church Street, from the SC-born Basil family.",
+        "price": "$$",
+        "vibe": "Upscale Thai",
+        "sponsored": false,
+        "phone": "(704) 332-7212",
+        "area": "Uptown",
+        "address": "210 N Church St"
+      },
+      {
+        "name": "O-Ku Charlotte",
+        "desc": "Sleek sushi and Japanese plates in South End.",
+        "price": "$$$",
+        "vibe": "Sushi",
+        "sponsored": false,
+        "phone": "(704) 594-1922",
+        "area": "South End",
+        "address": "2000 South Blvd"
+      },
+      {
+        "name": "Soul Gastrolounge",
+        "desc": "Sushi and small plates — just relaunched at The Pass on Raleigh Street.",
+        "price": "$$",
+        "vibe": "Relaunched 2025",
+        "sponsored": false,
+        "phone": "(704) 348-1848",
+        "area": "NoDa",
+        "address": "4110 Raleigh St Ste 120"
+      },
+      {
+        "name": "The Dumpling Lady",
+        "desc": "Sichuan dumplings and noodles at Optimist Hall.",
+        "price": "$",
+        "vibe": "Dumplings",
+        "sponsored": false,
+        "phone": "(980) 595-6174",
+        "area": "Optimist Park",
+        "address": "Optimist Hall, 1115 N Brevard St"
+      },
+      {
+        "name": "Lang Van",
+        "desc": "Charlotte's beloved Vietnamese institution on Shamrock Drive.",
+        "price": "$$",
+        "vibe": "Vietnamese icon",
+        "sponsored": false,
+        "phone": "(704) 531-9525",
+        "area": "East Charlotte",
+        "address": "3019 Shamrock Dr"
+      },
+      {
+        "name": "Koishi",
+        "desc": "Japanese and Chinese kitchen with a sushi bar in Cotswold.",
+        "price": "$$",
+        "vibe": "Sushi + Chinese",
+        "sponsored": false,
+        "phone": "(704) 442-9886",
+        "area": "East Charlotte",
+        "address": "120 N Sharon Amity Rd"
+      },
+      {
+        "name": "The Cowfish Sushi Burger Bar",
+        "desc": "Sushi meets burgers in SouthPark — home of the burgushi.",
+        "price": "$$",
+        "vibe": "Burgushi",
+        "sponsored": false,
+        "phone": "(704) 365-1922",
+        "area": "SouthPark",
+        "address": "4310 Sharon Rd Ste X05"
+      },
+      {
+        "name": "Yama Asian Fusion",
+        "desc": "Asian fusion and sushi in SouthPark — freshly reopened in fall 2026.",
+        "price": "$$",
+        "vibe": "Just reopened",
+        "sponsored": false,
+        "phone": "(704) 295-0905",
+        "area": "SouthPark",
+        "address": "720 Governor Morrison St Ste 130"
+      },
+      {
+        "name": "Seoul Food Meat Company",
+        "desc": "Korean BBQ meets Southern smoke in South End — soy-garlic wings, kimchi fries and karaoke rooms, open late.",
+        "price": "$$",
+        "vibe": "Korean BBQ",
+        "sponsored": false,
+        "phone": "(980) 299-5143",
+        "area": "South End",
+        "address": "1400 S Church St Ste A"
+      }
+    ],
+    "Pizza": [
+      {
+        "name": "Zepeddie's Pizzeria",
+        "desc": "NY-style pies in LoSo — a Charlotte original revived in 2024.",
+        "price": "$",
+        "vibe": "NY-style pies",
+        "sponsored": true,
+        "phone": "(704) 522-7772",
+        "area": "LoSo",
+        "address": "4516 Nations Crossing Rd"
+      },
+      {
+        "name": "Protagonist Pizza & Brewery",
+        "desc": "Brewery plus pizza kitchen in LoSo — house brews, hot pies.",
+        "price": "$$",
+        "vibe": "Brewery pies",
+        "sponsored": false,
+        "phone": "(980) 209-0735",
+        "area": "LoSo",
+        "address": "227 Southside Dr Unit A"
+      },
+      {
+        "name": "Inizio Pizza Napoletana",
+        "desc": "Neapolitan pies — the original Park Road Inizio.",
+        "price": "$$",
+        "vibe": "Neapolitan",
+        "sponsored": false,
+        "phone": "(704) 900-0929",
+        "area": "Dilworth",
+        "address": "2230 Park Rd"
+      },
+      {
+        "name": "Benny Pennello's",
+        "desc": "28-inch NY pies and by-the-slice in the heart of NoDa.",
+        "price": "$",
+        "vibe": "28-inch pies",
+        "sponsored": false,
+        "phone": "(980) 949-8398",
+        "area": "NoDa",
+        "address": "2909 N Davidson St Ste 100"
+      },
+      {
+        "name": "Intermezzo Pizzeria & Café",
+        "desc": "Serbian-European café-pizzeria on 10th Street.",
+        "price": "$$",
+        "vibe": "Café-pizzeria",
+        "sponsored": false,
+        "phone": "(704) 347-2626",
+        "area": "Plaza Midwood",
+        "address": "1427 E 10th St"
+      },
+      {
+        "name": "Hawthorne's New York Pizza & Bar",
+        "desc": "NY pizza and Italian-American plates — the 7th Street original.",
+        "price": "$$",
+        "vibe": "NY pizza",
+        "sponsored": false,
+        "phone": "(704) 358-9339",
+        "area": "Elizabeth",
+        "address": "1701 E 7th St"
+      }
+    ],
+    "Burgers": [
+      {
+        "name": "Brooks' Sandwich House",
+        "desc": "Cash-only burgers and dogs — a NoDa lunch institution.",
+        "price": "$",
+        "vibe": "Cash only · lunch",
+        "sponsored": false,
+        "phone": "(704) 375-7808",
+        "area": "NoDa",
+        "address": "2710 N Brevard St"
+      },
+      {
+        "name": "Jack Brown's Beer & Burger Joint",
+        "desc": "Wagyu burgers and a serious beer list on Davidson Street.",
+        "price": "$$",
+        "vibe": "Wagyu burgers",
+        "sponsored": false,
+        "phone": "(704) 817-8231",
+        "area": "NoDa",
+        "address": "3220 N Davidson St"
+      },
+      {
+        "name": "Harriet's Hamburgers",
+        "desc": "Smash burgers at Optimist Hall.",
+        "price": "$",
+        "vibe": "Smash burgers",
+        "sponsored": false,
+        "phone": "(704) 619-1524",
+        "area": "Optimist Park",
+        "address": "Optimist Hall, 1115 N Brevard St"
+      },
+      {
+        "name": "Moo & Brew",
+        "desc": "Burgers and craft beer on Central Ave.",
+        "price": "$$",
+        "vibe": "Burger gastropub",
+        "sponsored": false,
+        "phone": "(980) 585-4148",
+        "area": "Plaza Midwood",
+        "address": "1300 Central Ave"
+      },
+      {
+        "name": "Ace No. 3",
+        "desc": "Burgers, shakes and beer in Belmont Village.",
+        "price": "$",
+        "vibe": "Burgers & shakes",
+        "sponsored": false,
+        "phone": "(704) 910-2200",
+        "area": "Belmont",
+        "address": "1001 Belmont Ave"
+      },
+      {
+        "name": "Pinky's Westside Grill",
+        "desc": "Eclectic burgers and the famous fried pickles on Morehead Street.",
+        "price": "$$",
+        "vibe": "Fried pickles",
+        "sponsored": false,
+        "phone": "(704) 332-0402",
+        "area": "West Charlotte",
+        "address": "1600 W Morehead St"
+      }
+    ],
+    "Breakfast & Brunch": [
+      {
+        "name": "Community Matters Cafe",
+        "desc": "Mission-driven café from Charlotte Rescue Mission — breakfast and lunch, Mon–Fri.",
+        "price": "$",
+        "vibe": "Nonprofit café",
+        "sponsored": false,
+        "phone": "(980) 237-2147",
+        "area": "Uptown",
+        "address": "821 W 1st St"
+      },
+      {
+        "name": "Uptown Yolk",
+        "desc": "Southern brunch from the Collier family on South Tryon.",
+        "price": "$$",
+        "vibe": "Southern brunch",
+        "sponsored": false,
+        "phone": "(704) 526-0494",
+        "area": "Uptown",
+        "address": "1220 S Tryon St"
+      },
+      {
+        "name": "Midnight Diner",
+        "desc": "The 24-hour diner across from Spectrum Center — breakfast at any hour.",
+        "price": "$",
+        "vibe": "24-hour diner",
+        "sponsored": false,
+        "phone": "(980) 207-3641",
+        "area": "South End",
+        "address": "420 E Trade St"
+      },
+      {
+        "name": "Amélie's French Bakery",
+        "desc": "The original Amélie's — French bakery and café, NoDa's sweet tooth.",
+        "price": "$$",
+        "vibe": "French bakery",
+        "sponsored": false,
+        "phone": "(704) 376-1781",
+        "area": "NoDa",
+        "address": "136 E 36th St"
+      },
+      {
+        "name": "Cafe Monte French Bakery & Cafe",
+        "desc": "French bistro and bakery on Fairview Road.",
+        "price": "$$",
+        "vibe": "French bistro",
+        "sponsored": false,
+        "phone": "(704) 552-1116",
+        "area": "SouthPark",
+        "address": "6700 Fairview Rd Ste 108"
+      }
+    ],
+    "Mediterranean": [
+      {
+        "name": "Mariposa",
+        "desc": "Global small plates and tapas at the Mint Museum Uptown.",
+        "price": "$$",
+        "vibe": "Museum tapas",
+        "sponsored": false,
+        "phone": "(704) 910-0865",
+        "area": "Uptown",
+        "address": "500 S Tryon St"
+      },
+      {
+        "name": "The Mad Greek of Charlotte",
+        "desc": "Greek favorites on South Blvd — Charlotte's own Mad Greek.",
+        "price": "$$",
+        "vibe": "Greek",
+        "sponsored": false,
+        "phone": "(704) 523-8296",
+        "area": "South Blvd",
+        "address": "5011 South Blvd"
+      },
+      {
+        "name": "Kid Cashew",
+        "desc": "Wood-fire Mediterranean grill on East Blvd.",
+        "price": "$$",
+        "vibe": "Wood-fire grill",
+        "sponsored": false,
+        "phone": "(704) 208-4148",
+        "area": "Dilworth",
+        "address": "1608 East Blvd"
+      },
+      {
+        "name": "Dilworth Tasting Room",
+        "desc": "Wine bar and small plates on Tremont Ave in Dilworth.",
+        "price": "$$",
+        "vibe": "Wine bar",
+        "sponsored": false,
+        "phone": "(704) 595-3337",
+        "area": "Dilworth",
+        "address": "300 E Tremont Ave"
+      },
+      {
+        "name": "Yafo Kitchen",
+        "desc": "Middle Eastern fast-casual on Central Ave.",
+        "price": "$",
+        "vibe": "Fast-casual",
+        "sponsored": false,
+        "phone": "(980) 224-8007",
+        "area": "Plaza Midwood",
+        "address": "1331 Central Ave Ste 101"
+      }
+    ],
+    "Indian": [
+      {
+        "name": "Copper Modern Indian Cuisine",
+        "desc": "Modern Indian cuisine on East Blvd in Dilworth.",
+        "price": "$$",
+        "vibe": "Modern Indian",
+        "sponsored": false,
+        "phone": "(704) 333-0063",
+        "area": "Dilworth",
+        "address": "311 East Blvd"
+      },
+      {
+        "name": "Botiwalla by Chai Pani",
+        "desc": "Indian street food at Optimist Hall, from the Chai Pani group.",
+        "price": "$",
+        "vibe": "Street food",
+        "sponsored": false,
+        "phone": "(980) 296-3993",
+        "area": "Optimist Park",
+        "address": "Optimist Hall, 1115 N Brevard St"
+      },
+      {
+        "name": "Passage to India",
+        "desc": "North and South Indian — the University area's long-running anchor.",
+        "price": "$$",
+        "vibe": "Indian anchor",
+        "sponsored": false,
+        "phone": "(704) 549-1886",
+        "area": "University",
+        "address": "9510 University City Blvd #101"
+      },
+      {
+        "name": "The Blue Taj",
+        "desc": "Indian dining in Ballantyne Village, sister spot to Copper in Dilworth.",
+        "price": "$$",
+        "vibe": "Ballantyne Village",
+        "sponsored": false,
+        "phone": "(704) 369-5777",
+        "area": "Ballantyne",
+        "address": "14815 Ballantyne Village Way Ste 170"
+      }
+    ],
+    "BBQ": [
+      {
+        "name": "Midwood Smokehouse",
+        "desc": "NC smokehouse flagship on Central Ave in Plaza Midwood.",
+        "price": "$$",
+        "vibe": "Smokehouse",
+        "sponsored": false,
+        "phone": "(704) 295-4227",
+        "area": "Plaza Midwood",
+        "address": "1401 Central Ave"
+      },
+      {
+        "name": "Sweet Lew's BBQ",
+        "desc": "Carolina BBQ on Belmont Ave.",
+        "price": "$$",
+        "vibe": "Carolina 'cue",
+        "sponsored": false,
+        "phone": "(980) 224-7584",
+        "area": "Belmont",
+        "address": "923 Belmont Ave"
+      },
+      {
+        "name": "Noble Smoke",
+        "desc": "Southern barbecue on Freedom Drive, from the Noble group.",
+        "price": "$$",
+        "vibe": "Southern BBQ",
+        "sponsored": false,
+        "phone": "(704) 703-5252",
+        "area": "West Charlotte",
+        "address": "2216 Freedom Dr"
+      }
+    ],
+    "Steakhouse": [
+      {
+        "name": "The Cellar at Duckworth's",
+        "desc": "Speakeasy gastropub in the cellar at Duckworth's — Uptown's steakhouse spirit.",
+        "price": "$$$",
+        "vibe": "Speakeasy cellar",
+        "sponsored": false,
+        "phone": "(980) 349-4078",
+        "area": "Uptown",
+        "address": "330 N Tryon St"
+      },
+      {
+        "name": "Beef 'N Bottle",
+        "desc": "Old-school steakhouse since 1958 — dark room, big steaks, zero reinvention.",
+        "price": "$$$",
+        "vibe": "Since 1958",
+        "sponsored": false,
+        "phone": "(704) 523-9977",
+        "area": "South Blvd",
+        "address": "4538 South Blvd"
+      },
+      {
+        "name": "Oak Steakhouse",
+        "desc": "SouthPark steakhouse from the Indigo Road group.",
+        "price": "$$$",
+        "vibe": "Steakhouse",
+        "sponsored": false,
+        "phone": "(704) 954-8900",
+        "area": "SouthPark",
+        "address": "4777 Sharon Rd Ste 125"
+      }
+    ],
+    "Fine Dining": [
+      {
+        "name": "Fahrenheit",
+        "desc": "Rooftop fine dining on the 21st floor, the whole Uptown skyline below.",
+        "price": "$$$",
+        "vibe": "Rooftop · 21st floor",
+        "sponsored": false,
+        "phone": "(980) 237-6718",
+        "area": "Uptown",
+        "address": "222 S Caldwell St, 21st Fl"
+      },
+      {
+        "name": "McNinch House Restaurant",
+        "desc": "Tasting menus and Continental fine dining in a Fourth Ward house.",
+        "price": "$$$",
+        "vibe": "Tasting menus",
+        "sponsored": false,
+        "phone": "(704) 332-6159",
+        "area": "Uptown",
+        "address": "511 N Church St"
+      },
+      {
+        "name": "The Goodyear House",
+        "desc": "Modern Southern fine dining in a Davidson Street house in NoDa.",
+        "price": "$$$",
+        "vibe": "Modern Southern",
+        "sponsored": false,
+        "phone": "(704) 910-0132",
+        "area": "NoDa",
+        "address": "3032 N Davidson St"
+      },
+      {
+        "name": "Supperland",
+        "desc": "Southern steakhouse fine dining inside a converted mid-century church.",
+        "price": "$$$",
+        "vibe": "In a church",
+        "sponsored": false,
+        "phone": "(704) 817-7514",
+        "area": "Plaza Midwood",
+        "address": "1212 The Plaza"
+      },
+      {
+        "name": "The Fig Tree Restaurant",
+        "desc": "French-Italian seasonal dining in a 1913 craftsman bungalow.",
+        "price": "$$$",
+        "vibe": "1913 bungalow",
+        "sponsored": false,
+        "phone": "(704) 332-3322",
+        "area": "Elizabeth",
+        "address": "1601 E 7th St"
+      },
+      {
+        "name": "Customshop",
+        "desc": "Chef-driven modern trattoria on Elizabeth Ave.",
+        "price": "$$$",
+        "vibe": "Chef-driven",
+        "sponsored": false,
+        "phone": "(704) 333-3396",
+        "area": "Elizabeth",
+        "address": "1601 Elizabeth Ave"
+      },
+      {
+        "name": "Barrington's Restaurant",
+        "desc": "Upscale New American bistro on Fairview Road.",
+        "price": "$$$",
+        "vibe": "New American",
+        "sponsored": false,
+        "phone": "(704) 364-5755",
+        "area": "SouthPark",
+        "address": "7822 Fairview Rd"
+      },
+      {
+        "name": "Counter-",
+        "desc": "Michelin-starred tasting-menu counter on Morehead Street.",
+        "price": "$$$",
+        "vibe": "Michelin-starred",
+        "sponsored": false,
+        "phone": "(980) 292-2090",
+        "area": "West Charlotte",
+        "address": "2001 W Morehead St Ste D"
+      },
+      {
+        "name": "Restaurant Constance",
+        "desc": "Farm-to-table seasonal cooking in West Charlotte — Michelin Guide listed.",
+        "price": "$$$",
+        "vibe": "Farm-to-table",
+        "sponsored": false,
+        "phone": "(980) 549-1999",
+        "area": "West Charlotte",
+        "address": "2200 Thrift Rd"
+      }
+    ]
+  }
+}
