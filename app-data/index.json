@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updated": "2026-12-15",
+  "towns": [
+    {
+      "id": "hickory",
+      "name": "Hickory",
+      "state": "NC",
+      "live": true,
+      "lat": 35.7345,
+      "lng": -81.3445,
+      "restaurantCount": 42,
+      "cuisineCount": 8
+    },
+    {
+      "id": "charlotte",
+      "name": "Charlotte",
+      "state": "NC",
+      "live": true,
+      "lat": 35.2271,
+      "lng": -80.8431,
+      "restaurantCount": 89,
+      "cuisineCount": 13
+    }
+  ]
+}
