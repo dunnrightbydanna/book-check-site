@@ -1,0 +1,503 @@
+{
+  "id": "hickory",
+  "name": "Hickory",
+  "state": "NC",
+  "live": true,
+  "webWheel": "https://dunnrightbydanna.com/w/hickory",
+  "cuisines": [
+    {
+      "name": "Mexican",
+      "color": "#E8002D",
+      "tag": "Tacos, queso & margarita energy"
+    },
+    {
+      "name": "Chinese",
+      "color": "#FF6D00",
+      "tag": "Noodles, dumplings & all the sauces"
+    },
+    {
+      "name": "Italian",
+      "color": "#00A651",
+      "tag": "Pasta, red sauce & garlic bread"
+    },
+    {
+      "name": "Pizza",
+      "color": "#FFC400",
+      "tag": "Cheesy, slice-y, crowd-pleasy"
+    },
+    {
+      "name": "Sushi",
+      "color": "#0066FF",
+      "tag": "Rolls, nigiri & fresh fish"
+    },
+    {
+      "name": "BBQ",
+      "color": "#D97706",
+      "tag": "Smoky, saucy & finger-lickin’"
+    },
+    {
+      "name": "Thai",
+      "color": "#8B00FF",
+      "tag": "Sweet heat & basil for days"
+    },
+    {
+      "name": "American",
+      "color": "#0057FF",
+      "tag": "Burgers, fries & diner classics"
+    }
+  ],
+  "restaurants": {
+    "Mexican": [
+      {
+        "name": "Casa Fiesta",
+        "desc": "Family spot famous for sizzling fajitas and a salsa bar that means business.",
+        "price": "$$",
+        "vibe": "Lively",
+        "sponsored": false
+      },
+      {
+        "name": "El Camino Cantina",
+        "desc": "Street tacos, elote, and the biggest burritos on this side of town.",
+        "price": "$",
+        "vibe": "Casual",
+        "sponsored": false
+      },
+      {
+        "name": "Taco Toro",
+        "desc": "Fast, fun taco truck-turned-diner. The birria tacos are the whole personality.",
+        "price": "$",
+        "vibe": "Quick bite",
+        "sponsored": false,
+        "isNew": true,
+        "menu": [
+          [
+            "Birria Tacos",
+            "$11"
+          ],
+          [
+            "Street Taco Trio",
+            "$9"
+          ],
+          [
+            "Elote Cup",
+            "$6"
+          ],
+          [
+            "Churros with Chocolate",
+            "$5"
+          ]
+        ]
+      },
+      {
+        "name": "La Cocina Rosa",
+        "desc": "Grandma-style enchiladas and homemade tortillas, made fresh every morning.",
+        "price": "$$",
+        "vibe": "Cozy",
+        "sponsored": false
+      },
+      {
+        "name": "Sol & Lime",
+        "desc": "Bright rooftop cantina with queso flights and sunset views.",
+        "price": "$$$",
+        "vibe": "Date night",
+        "sponsored": true,
+        "menu": [
+          [
+            "Queso Flight",
+            "$12"
+          ],
+          [
+            "Sizzling Fajitas for Two",
+            "$26"
+          ],
+          [
+            "Baja Fish Tacos",
+            "$17"
+          ],
+          [
+            "House Margarita",
+            "$11"
+          ]
+        ]
+      }
+    ],
+    "Chinese": [
+      {
+        "name": "Golden Dragon",
+        "desc": "Crispy orange chicken, hand-pulled noodles, and portions built for leftovers.",
+        "price": "$$",
+        "vibe": "Family style",
+        "sponsored": false
+      },
+      {
+        "name": "Jade Garden",
+        "desc": "Quiet, pretty dining room with dim sum on weekends.",
+        "price": "$$",
+        "vibe": "Relaxed",
+        "sponsored": false
+      },
+      {
+        "name": "Happy Wok",
+        "desc": "Speedy takeout hero — hot, fresh, and ready before you’ve parked.",
+        "price": "$",
+        "vibe": "Takeout",
+        "sponsored": false,
+        "isNew": true
+      },
+      {
+        "name": "Lotus House",
+        "desc": "Soup dumplings worth writing home about. Get the spicy wontons too.",
+        "price": "$$",
+        "vibe": "Foodie pick",
+        "sponsored": false
+      },
+      {
+        "name": "Dragon Pearl",
+        "desc": "Late-night noodle bar with a chef’s tasting menu on Fridays.",
+        "price": "$$$",
+        "vibe": "Date night",
+        "sponsored": true,
+        "menu": [
+          [
+            "Soup Dumplings (6)",
+            "$13"
+          ],
+          [
+            "Dan Dan Noodles",
+            "$16"
+          ],
+          [
+            "Peking Duck, Half",
+            "$32"
+          ],
+          [
+            "Chef's Tasting Menu",
+            "$45"
+          ]
+        ]
+      }
+    ],
+    "Italian": [
+      {
+        "name": "Bella Notte",
+        "desc": "Candlelit, red-checkered, and the lasagna has a fan club.",
+        "price": "$$",
+        "vibe": "Romantic",
+        "sponsored": false
+      },
+      {
+        "name": "Olive & Vine",
+        "desc": "Fresh pasta made in-house daily, plus a bread basket that starts fights.",
+        "price": "$$$",
+        "vibe": "Date night",
+        "sponsored": false
+      },
+      {
+        "name": "Mama Rosa’s",
+        "desc": "Big plates, bigger welcome. Nobody leaves Mama Rosa’s hungry. Nobody.",
+        "price": "$$",
+        "vibe": "Family",
+        "sponsored": false,
+        "menu": [
+          [
+            "Mama's Lasagna",
+            "$17"
+          ],
+          [
+            "Chicken Parmigiana",
+            "$19"
+          ],
+          [
+            "Garlic Bread Basket",
+            "$7"
+          ],
+          [
+            "Spaghetti & Meatballs",
+            "$16"
+          ],
+          [
+            "Tiramisu",
+            "$8"
+          ]
+        ]
+      },
+      {
+        "name": "Tony’s Trattoria",
+        "desc": "Wood-fired everything and a tiramisu people drive across town for.",
+        "price": "$$",
+        "vibe": "Cozy",
+        "sponsored": false
+      },
+      {
+        "name": "Lucca’s",
+        "desc": "Rooftop Italian with handmade gnocchi and live music on Saturdays.",
+        "price": "$$$",
+        "vibe": "Night out",
+        "sponsored": true
+      },
+      {
+        "name": "Palermo’s",
+        "desc": "Family-run Italian & Greek in Conover — pastas, pizzas, strombolis, gyros, and a dessert case people rave about.",
+        "price": "$$",
+        "vibe": "Family",
+        "sponsored": true,
+        "phone": "(828) 994-4346",
+        "address": "924 Conover Boulevard West, Conover, NC 28613",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palermo%27s%2C%20924%20Conover%20Boulevard%20West%2C%20Conover%2C%20NC%2028613"
+      }
+    ],
+    "Pizza": [
+      {
+        "name": "Slice Works",
+        "desc": "Giant New York slices, folded properly, eaten happily.",
+        "price": "$",
+        "vibe": "Casual",
+        "sponsored": false
+      },
+      {
+        "name": "Fire Oven Co.",
+        "desc": "Blistered wood-fired pies in 90 seconds flat. The hot honey pie is famous.",
+        "price": "$$",
+        "vibe": "Trendy",
+        "sponsored": false,
+        "isNew": true,
+        "menu": [
+          [
+            "Hot Honey Pie",
+            "$18"
+          ],
+          [
+            "Classic Margherita",
+            "$15"
+          ],
+          [
+            "Burrata & Sourdough",
+            "$12"
+          ],
+          [
+            "Wood-Fired Wings",
+            "$13"
+          ]
+        ]
+      },
+      {
+        "name": "Cheesy Wheel",
+        "desc": "Thick, gooey, extra-cheese-everything pizza. Napkins required.",
+        "price": "$",
+        "vibe": "Family",
+        "sponsored": false
+      },
+      {
+        "name": "Napoli Slice",
+        "desc": "Simple, perfect margherita the way Naples intended.",
+        "price": "$$",
+        "vibe": "Purist",
+        "sponsored": false
+      },
+      {
+        "name": "The Saucy Slice",
+        "desc": "Detroit-style squares with crispy cheese corners and a game room in back.",
+        "price": "$$",
+        "vibe": "Fun night",
+        "sponsored": true
+      },
+      {
+        "name": "Ivey Bros Pizza",
+        "desc": "Handcrafted square deep dish pizza — house-made dough made fresh daily, at Valley Hills Mall in Hickory.",
+        "price": "$",
+        "vibe": "Family",
+        "sponsored": true,
+        "phone": "(828) 855-0081",
+        "address": "1960 US Hwy 70 SE, Hickory, NC 28602",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ivey%20Bros%20Pizza%2C%201960%20US%20Hwy%2070%20SE%2C%20Hickory%2C%20NC%2028602"
+      }
+    ],
+    "Sushi": [
+      {
+        "name": "Sakura Roll",
+        "desc": "Creative rolls, super-fresh fish, and a chef who remembers your order.",
+        "price": "$$$",
+        "vibe": "Date night",
+        "sponsored": false
+      },
+      {
+        "name": "Tokyo Table",
+        "desc": "Casual sushi bar with lunch specials that punch way above their price.",
+        "price": "$$",
+        "vibe": "Casual",
+        "sponsored": false
+      },
+      {
+        "name": "Umami House",
+        "desc": "Omakase counter — sit down, trust the chef, leave amazed.",
+        "price": "$$$",
+        "vibe": "Splurge",
+        "sponsored": false
+      },
+      {
+        "name": "Rolling Sushi",
+        "desc": "Conveyor-belt fun: grab what looks good as it rolls on by.",
+        "price": "$$",
+        "vibe": "Playful",
+        "sponsored": false,
+        "isNew": true
+      },
+      {
+        "name": "Blue Fin Bay",
+        "desc": "Waterfront sushi with a sunset happy hour and toro worth the trip.",
+        "price": "$$$",
+        "vibe": "Scenic",
+        "sponsored": true,
+        "menu": [
+          [
+            "Toro Nigiri (2 pc)",
+            "$14"
+          ],
+          [
+            "Sunset Roll",
+            "$19"
+          ],
+          [
+            "Hamachi Crudo",
+            "$16"
+          ],
+          [
+            "Mochi Ice Cream",
+            "$7"
+          ]
+        ]
+      }
+    ],
+    "BBQ": [
+      {
+        "name": "Smoky Ridge BBQ",
+        "desc": "Brisket smoked 14 hours, sold until it’s gone — and it goes.",
+        "price": "$$",
+        "vibe": "Hearty",
+        "sponsored": false
+      },
+      {
+        "name": "Pit Boss",
+        "desc": "Ribs, burnt ends, and a sauce lineup from sweet to ‘sign a waiver.’",
+        "price": "$$",
+        "vibe": "Bold",
+        "sponsored": false
+      },
+      {
+        "name": "Hickory Smokehouse",
+        "desc": "Classic Carolina-style ’cue with hushpuppies and sweet tea by the gallon.",
+        "price": "$",
+        "vibe": "Down-home",
+        "sponsored": false
+      },
+      {
+        "name": "Brisket & Co.",
+        "desc": "Small-batch smokehouse; the brisket grilled cheese is a local legend.",
+        "price": "$$",
+        "vibe": "Foodie pick",
+        "sponsored": false,
+        "isNew": true
+      },
+      {
+        "name": "Ember & Oak",
+        "desc": "Upscale smokehouse with smoked cocktails and a bourbon list to match.",
+        "price": "$$$",
+        "vibe": "Night out",
+        "sponsored": true
+      }
+    ],
+    "Thai": [
+      {
+        "name": "Bangkok Basil",
+        "desc": "Pad thai with real tamarind tang and basil straight from the garden.",
+        "price": "$$",
+        "vibe": "Cozy",
+        "sponsored": false
+      },
+      {
+        "name": "Spice Route",
+        "desc": "You pick the heat, 1 to 10. Level 10 has ended friendships. (Worth it.)",
+        "price": "$$",
+        "vibe": "Adventurous",
+        "sponsored": false
+      },
+      {
+        "name": "Thai Orchid",
+        "desc": "Elegant room, fragrant curries, and mango sticky rice to finish.",
+        "price": "$$",
+        "vibe": "Relaxed",
+        "sponsored": false
+      },
+      {
+        "name": "Lemongrass Lane",
+        "desc": "Bright, fresh, fast — the green curry tastes like a garden party.",
+        "price": "$",
+        "vibe": "Quick bite",
+        "sponsored": false
+      },
+      {
+        "name": "Saffron Sky",
+        "desc": "Rooftop Thai with tom kha martinis and city views.",
+        "price": "$$$",
+        "vibe": "Date night",
+        "sponsored": true
+      }
+    ],
+    "American": [
+      {
+        "name": "Burger Barn",
+        "desc": "Smash burgers, crinkle fries, and shakes thick enough to stand a straw in.",
+        "price": "$",
+        "vibe": "Classic",
+        "sponsored": false
+      },
+      {
+        "name": "Route 66 Diner",
+        "desc": "Jukebox, vinyl booths, and a patty melt that never misses.",
+        "price": "$",
+        "vibe": "Retro",
+        "sponsored": false
+      },
+      {
+        "name": "The Hungry Bear",
+        "desc": "Big portions, bigger menu — chicken-fried everything, happily.",
+        "price": "$$",
+        "vibe": "Hearty",
+        "sponsored": false
+      },
+      {
+        "name": "Stack & Smoke",
+        "desc": "Burgers stacked tall with house-smoked bacon and secret sauce.",
+        "price": "$$",
+        "vibe": "Trendy",
+        "sponsored": false
+      },
+      {
+        "name": "Liberty Grill",
+        "desc": "Rooftop burgers and craft shakes with a view of the whole town.",
+        "price": "$$",
+        "vibe": "Night out",
+        "sponsored": true,
+        "isNew": true,
+        "menu": [
+          [
+            "Rooftop Smash Burger",
+            "$16"
+          ],
+          [
+            "BBQ Bacon Burger",
+            "$18"
+          ],
+          [
+            "Loaded Crinkle Fries",
+            "$9"
+          ],
+          [
+            "Craft Shake",
+            "$8"
+          ]
+        ]
+      }
+    ]
+  }
+}
