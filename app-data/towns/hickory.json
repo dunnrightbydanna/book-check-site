@@ -44,6 +44,36 @@
       "name": "American",
       "color": "#0057FF",
       "tag": "Burgers, fries & diner classics"
+    },
+    {
+      "name": "Seafood",
+      "color": "#0277BD",
+      "tag": "Raw bars, oysters & fresh catch"
+    },
+    {
+      "name": "Latin",
+      "color": "#009688",
+      "tag": "Tapas, empanadas & bold Latin flavors"
+    },
+    {
+      "name": "Indian",
+      "color": "#FF5722",
+      "tag": "Curries, naan & tandoori spice"
+    },
+    {
+      "name": "Middle Eastern",
+      "color": "#7CB342",
+      "tag": "Shawarma, falafel & Mediterranean plates"
+    },
+    {
+      "name": "Peruvian",
+      "color": "#AD1457",
+      "tag": "Ceviche, saltados & pisco sours"
+    },
+    {
+      "name": "Café & Deli",
+      "color": "#6D4C41",
+      "tag": "Cafés, delis & Southern comfort"
     }
   ],
   "restaurants": {
@@ -119,6 +149,20 @@
             "$11"
           ]
         ]
+      },
+      {
+        "name": "Casa Azul",
+        "desc": "Vibrant Mexican kitchen — tacos, enchiladas, and margaritas with a modern twist.",
+        "price": "$$",
+        "vibe": "Lively",
+        "sponsored": false
+      },
+      {
+        "name": "Chilango’s Tacos & Cantina",
+        "desc": "Mexico City-style tacos and cantina favorites, fast and full of flavor.",
+        "price": "$",
+        "vibe": "Casual",
+        "sponsored": false
       }
     ],
     "Chinese": [
@@ -244,6 +288,20 @@
         "phone": "(828) 994-4346",
         "address": "924 Conover Boulevard West, Conover, NC 28613",
         "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palermo%27s%2C%20924%20Conover%20Boulevard%20West%2C%20Conover%2C%20NC%2028613"
+      },
+      {
+        "name": "Rule Italian Prime and Pasta",
+        "desc": "Upscale Italian steakhouse — prime cuts, handmade pastas, and a serious wine list.",
+        "price": "$$$",
+        "vibe": "Date night",
+        "sponsored": false
+      },
+      {
+        "name": "Da Vinci’s",
+        "desc": "White-tablecloth Italian — veal, seafood pastas, and old-world hospitality.",
+        "price": "$$$",
+        "vibe": "Romantic",
+        "sponsored": false
       }
     ],
     "Pizza": [
@@ -310,6 +368,13 @@
         "phone": "(828) 855-0081",
         "address": "1960 US Hwy 70 SE, Hickory, NC 28602",
         "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ivey%20Bros%20Pizza%2C%201960%20US%20Hwy%2070%20SE%2C%20Hickory%2C%20NC%2028602"
+      },
+      {
+        "name": "Geppeto’s Pizza",
+        "desc": "Longtime local pizzeria — hand-tossed pies, subs, and Italian comfort plates.",
+        "price": "$$",
+        "vibe": "Family",
+        "sponsored": false
       }
     ],
     "Sushi": [
@@ -366,6 +431,13 @@
             "$7"
           ]
         ]
+      },
+      {
+        "name": "Cowa Saké",
+        "desc": "Sleek Japanese spot — fresh sushi, saké, and shareable small plates.",
+        "price": "$$$",
+        "vibe": "Trendy",
+        "sponsored": false
       }
     ],
     "BBQ": [
@@ -404,6 +476,28 @@
         "price": "$$$",
         "vibe": "Night out",
         "sponsored": true
+      },
+      {
+        "name": "Apple City BBQ",
+        "desc": "Slow-smoked Carolina ’cue — pulled pork, ribs, and brisket with a sweet-heat sauce.",
+        "price": "$$",
+        "vibe": "Down-home",
+        "sponsored": false
+      },
+      {
+        "name": "Sims Country Bar-B-Que",
+        "desc": "Old-school country barbecue — chopped pork, slaw, and hushpuppies done the classic way.",
+        "price": "$",
+        "vibe": "Classic",
+        "sponsored": false
+      },
+      {
+        "name": "Jim ’N Nick’s Bar-B-Q",
+        "desc": "The regional ’cue favorite — slow-smoked meats, cheese biscuits, and banana pudding.",
+        "price": "$$",
+        "vibe": "Family",
+        "sponsored": false,
+        "phone": "(828) 278-7930"
       }
     ],
     "Thai": [
@@ -497,6 +591,102 @@
             "$8"
           ]
         ]
+      },
+      {
+        "name": "Copper Penny Grill",
+        "desc": "Neighborhood grill — burgers, wings, and cold drinks in a laid-back room.",
+        "price": "$$",
+        "vibe": "Casual",
+        "sponsored": false
+      },
+      {
+        "name": "Olde Hickory Tap Room",
+        "desc": "Downtown tap room — craft beers, pub plates, and a patio on Union Square.",
+        "price": "$$",
+        "vibe": "Night out",
+        "sponsored": false
+      },
+      {
+        "name": "Lake Hickory Pub & Marina",
+        "desc": "Waterfront pub at the marina — burgers, seafood baskets, and sunset views over Lake Hickory.",
+        "price": "$$",
+        "vibe": "Scenic",
+        "sponsored": false
+      },
+      {
+        "name": "FOURK",
+        "desc": "Modern American kitchen — seasonal plates and craft cocktails, chef-driven and fresh.",
+        "price": "$$$",
+        "vibe": "Foodie pick",
+        "sponsored": false
+      },
+      {
+        "name": "The Downbeat",
+        "desc": "Bar & grill with live music — burgers, wings, and a stage that keeps the night going.",
+        "price": "$$",
+        "vibe": "Live music",
+        "sponsored": false
+      }
+    ],
+    "Seafood": [
+      {
+        "name": "Standard Oyster Company",
+        "desc": "Raw bar and seafood house — fresh oysters, shrimp, and the catch of the day.",
+        "price": "$$$",
+        "vibe": "Foodie pick",
+        "sponsored": false
+      }
+    ],
+    "Latin": [
+      {
+        "name": "Boca",
+        "desc": "Latin-inspired tapas and shareables — bold flavors, craft cocktails, small plates to pass around.",
+        "price": "$$$",
+        "vibe": "Date night",
+        "sponsored": false
+      }
+    ],
+    "Indian": [
+      {
+        "name": "Taj Indian Cuisine",
+        "desc": "Fragrant curries, tandoori classics, and fresh naan — spice levels from mild to fiery.",
+        "price": "$$",
+        "vibe": "Cozy",
+        "sponsored": false
+      }
+    ],
+    "Middle Eastern": [
+      {
+        "name": "Famous Shawarma",
+        "desc": "Shawarma wraps, falafel, and kebabs — fast, fresh, and loaded with garlic sauce.",
+        "price": "$",
+        "vibe": "Quick bite",
+        "sponsored": false
+      }
+    ],
+    "Peruvian": [
+      {
+        "name": "El Batán Peruvian Kitchen + Bar",
+        "desc": "Peruvian kitchen & bar — ceviche, lomo saltado, and pisco cocktails.",
+        "price": "$$",
+        "vibe": "Adventurous",
+        "sponsored": false
+      }
+    ],
+    "Café & Deli": [
+      {
+        "name": "North Hickory Market",
+        "desc": "Market café & deli — sandwiches, salads, and local goods to take home.",
+        "price": "$$",
+        "vibe": "Casual",
+        "sponsored": false
+      },
+      {
+        "name": "Brookwood Cafe & Catering",
+        "desc": "Southern comfort café — home-style plates, daily specials, and catering for a crowd.",
+        "price": "$",
+        "vibe": "Down-home",
+        "sponsored": false
       }
     ]
   }
