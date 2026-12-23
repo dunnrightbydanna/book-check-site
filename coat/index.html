@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Suspect List — Answer Check — The Suspect List</title>
+<title>Know The Good Book - Suspects Unveiled - Answer Check</title>
 <style>
-body{background:#efe9db;font-family:Georgia,'Times New Roman',serif;
+body{background:#232c4e;font-family:Georgia,'Times New Roman',serif;
 color:#26221a;margin:0;padding:2.5rem 1rem;}
-.file{max-width:620px;margin:0 auto;background:#fbf7ec;border:3px double #4a4234;
-padding:2.2rem 2.4rem 2.4rem;box-shadow:0 6px 24px rgba(60,50,30,.25);}
-.stamp{display:inline-block;border:3px solid #6b6252;color:#6b6252;
+.file{max-width:620px;margin:0 auto;background:#f7f2e7;border:3px double #4a4234;
+padding:2.2rem 2.4rem 2.4rem;box-shadow:0 6px 24px rgba(10,14,40,.45);}
+.stamp{display:inline-block;border:3px solid #4c5a8a;color:#4c5a8a;
 font-family:'Courier New',monospace;font-weight:bold;letter-spacing:.12em;
 padding:.25rem .7rem;transform:rotate(-4deg);margin-bottom:1.1rem;}
 h1{font-size:1.55rem;margin:.2rem 0 .4rem;letter-spacing:.02em;}
@@ -19,30 +19,37 @@ p{line-height:1.55;}
 input{width:100%;box-sizing:border-box;font-size:1.1rem;padding:.65rem .8rem;
 border:2px solid #4a4234;background:#fffdf6;font-family:inherit;}
 button{margin-top:.9rem;font-size:1.05rem;padding:.6rem 1.5rem;cursor:pointer;
-background:#4a4234;color:#fbf7ec;border:none;letter-spacing:.04em;}
+background:#2c3a6e;color:#f7f2e7;border:none;letter-spacing:.04em;}
 #result{display:none;margin-top:1.3rem;padding:1rem 1.2rem;line-height:1.5;}
 #result.right{display:block;background:#e6efdc;border:2px solid #4c6b3c;}
 #result.wrong{display:block;background:#f3e0d8;border:2px solid #8a4432;}
 .small{font-size:.85rem;color:#6b6252;margin-top:1.6rem;line-height:1.5;}
-a{color:#4a4234;}
 </style>
 </head>
 <body>
 <div class="file">
-  <div class="stamp">CASE FILE #001</div>
-  <h1>The Suspect List — Answer Check</h1>
-  <h2>Book One: The Train Ride to Salem</h2>
-  <p>Finished <b>Chapter One — The Note in the Pocket</b>? Type the one name the clues left standing in the Master Passenger Registry, exactly as the registry spells it. This page will tell you on the spot whether that passenger is cleared.</p>
+  <div class="stamp">SUSPECTS UNVEILED - BOOK ONE</div>
+  <h1>Know The Good Book - Answer Check</h1>
+  <h2>Book One: The Coat of Many Colors</h2>
+  <p>Finished the book? Type the one name the clues left standing -
+  the brother whose own words proposed selling Joseph - exactly as the
+  registry spells it. This page will tell you on the spot whether you
+  have him.</p>
   <input id="answer" type="text" autocomplete="off"
          placeholder="Type the name here">
   <br>
   <button id="go">Check the name</button>
   <div id="result"></div>
-  <p class="small">The check runs entirely on this page: your answer is compared against a one-way fingerprint and is never sent anywhere.<br>Finished the whole book? <a href="finale.html">Name the killer &rarr;</a></p>
+  <p class="small">The check runs entirely on this page: your answer is
+  compared against a one-way fingerprint and is never sent anywhere.</p>
 </div>
 <script>
-var RIGHT_MSG = "<b>CLEARED.</b> That is the name Chapter One leaves standing \u2014 and that passenger is <b>not</b> the killer. Write the name on Your Suspect List at the back of the book, then highlight it off the Master Passenger Registry. One name down.";
-var WRONG_MSG = "<b>NOT THE NAME.</b> That is not the name Chapter One leaves standing. Go back over the clues in order \u2014 one of them was applied wrong \u2014 and try again.";
+var RIGHT_MSG = "<b>THAT IS THE NAME.</b> The brother whose own words "
++ "proposed the sale - read them once more in Genesis 37:26-27. "
++ "Well worked, detective.";
+var WRONG_MSG = "<b>NOT THE NAME.</b> That is not the name the clues "
++ "leave standing. Walk the chapters again in order, checking each "
++ "clue in your Bible - one of them was applied wrong - and try again.";
 
 /*SHA256-BEGIN*/
 function sha256(ascii){function rr(v,a){return(v>>>a)|(v<<(32-a));}
@@ -72,12 +79,12 @@ function normName(s){return s.toLowerCase().replace(/-/g,' ')
 .replace(/[^a-z ]/g,'').replace(/\s+/g,' ').replace(/^\s+|\s+$/g,'');}
 
 
-var EXPECTED = '159e91a3705d6219c6b00dd83970f83ef4cb782939140a9c06eeba39f63e4a68';
+var EXPECTED = '74a1ef63e4b117ba525f2b30e78ccffdaa7fd3bf22c2d19bc4cbefa869cfa99d';
 function checkAnswer(){
   var v = normName(document.getElementById('answer').value);
   var out = document.getElementById('result');
   if(!v){ out.className='wrong'; out.style.display='block';
-    out.textContent = 'Type a name first — exactly as the registry spells it.';
+    out.textContent = 'Type a name first - exactly as the registry spells it.';
     return; }
   if(sha256(v) === EXPECTED){ out.className='right'; out.innerHTML = RIGHT_MSG; }
   else { out.className='wrong'; out.innerHTML = WRONG_MSG; }
